@@ -5,7 +5,7 @@ h2 {
 }
 
 body {
-  background-image: url(/pics/image.png);
+  background-image: url(./pics/image.png);
   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
   padding: 20px;
 }
@@ -78,4 +78,5 @@ img{
   margin: auto;
   margin-top: -25px;
 }
+
 
